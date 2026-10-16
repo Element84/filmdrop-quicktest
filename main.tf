@@ -19,7 +19,7 @@ module "filmdrop" {
   #  - example: reference a branch, tag, etc. (any value that "git checkout" supports)
   #      source  = "git::https://github.com/Element84/filmdrop-aws-tf-modules.git?ref=main"
   #      source  = "git::https://github.com/Element84/filmdrop-aws-tf-modules.git?ref=v2.55.0"
-  source = "git::https://github.com/Element84/filmdrop-aws-tf-modules.git?ref=main"
+  source = "git::https://github.com/Element84/filmdrop-aws-tf-modules.git?ref=v4.0.0"
 
   # You may need to set this to your Route53 hosted zone for testing some components of FilmDrop, but for many its not
   # required/you can leave this as-is
