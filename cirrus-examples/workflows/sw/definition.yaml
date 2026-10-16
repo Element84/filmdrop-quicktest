@@ -1,3 +1,0 @@
-name: sw-workflow
-state_machine_filepath: "cirrus/workflows/sw/state-machine.json"
-role_statements: []
